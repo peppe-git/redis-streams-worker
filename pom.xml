@@ -68,7 +68,7 @@
         <!-- Test only. -->
         <junit-jupiter.version>6.1.3</junit-jupiter.version>
         <assertj.version>3.27.7</assertj.version>
-        <awaitility.version>4.3.0</awaitility.version>
+        <awaitility.version>4.4.0</awaitility.version>
         <testcontainers.version>2.0.5</testcontainers.version>
 
         <!-- Docker image used by every Redis test; override with -Drsw.redis.image=redis:6.2-alpine -->
